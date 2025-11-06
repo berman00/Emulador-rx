@@ -1,3 +1,6 @@
 [submodule "lib/CmdParser"]
 	path = lib/CmdParser
 	url = https://github.com/pvizeli/CmdParser.git
+[submodule "lib/Servo"]
+	path = lib/Servo
+	url = https://github.com/arduino-libraries/Servo.git
